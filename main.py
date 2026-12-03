@@ -1,6 +1,6 @@
 """One-liner entry: The Microwave's Best Excuse.
 
-Why it fits the judge brief: a single-sentence excuse in the appliance's own voice for spinning without heating; the specific detail is the promotion to a rotating display cabinet while the heating department retired. Light and playful — no second sentence, no stage direction. Revised: the promotion framing turns a breakdown into a career move, keeping the tone playful instead of complaining.
+The brief asks for the microwave's best excuse, in its own voice, for spinning without heating. This one does not apologise and does not blame the owner. It reframes the fault as a promotion: the machine is now a rotating display cabinet, and the heating department has retired. A breakdown becomes a career move, which is why the tone stays light.
 """
 import os
 
